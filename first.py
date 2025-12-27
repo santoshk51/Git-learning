@@ -1,4 +1,4 @@
 str = "hello"
 a = "welcome"
 b = "world"
-c = "look"
+c = "look a like"
